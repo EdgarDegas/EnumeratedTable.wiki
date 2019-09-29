@@ -1,0 +1,1 @@
+Consider [the repository](https://github.com/EdgarDegas/EnumeratedTable) a best practice.
