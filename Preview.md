@@ -5,8 +5,6 @@
 
 An elegant way to layout a static table using Swift enum.
 
-## Preview
-
 Chaos in your setting view controller code? Try enum.
 
 ### Enumerate your sections and rows like this.
